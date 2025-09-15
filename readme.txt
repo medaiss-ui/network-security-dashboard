@@ -38,7 +38,7 @@ JSON / CSV (data export)
 ===========================================================================================================================
 📂 Installation & Usage 
 # 1. Clone the repo
-git clone https://github.com/myuser/SmartNetworkSecurityDashboard.git
+git clone https://github.com/medaiss-ui/network-security-dashboard/
 
 # 2. Go to project folder
 cd SmartNetworkSecurityDashboard
