@@ -1,0 +1,5 @@
+python-nmap
+scikit-learn
+matplotlib
+fpdf
+tkinter
